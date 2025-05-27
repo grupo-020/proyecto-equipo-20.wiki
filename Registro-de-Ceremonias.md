@@ -33,3 +33,8 @@
 ### Agustín García
 - **Lo que hice:** Configuré todo el entorno inicial: repositorio, invitaciones, Kanban, README, rama `develop`, rama personal, PR (pull request) a develop.
 - **Lo que haré:** Ayudar a los compañeros a crear sus ramas y PR, organizar el contenido del README, y mover Issues en el tablero.
+
+#### Natalia Martorina
+-** Qué hice: **Creé mi rama feature/login y agregué la estructura básica del formulario de login en el README. Me designe una Issue.
+-**Qué voy a hacer: ** Comenzar a trabajar con la Issue designada.
+
