@@ -38,3 +38,6 @@
 -** Qué hice: **Creé mi rama feature/login y agregué la estructura básica del formulario de login en el README. Me designe una Issue.
 -**Qué voy a hacer: ** Comenzar a trabajar con la Issue designada.
 
+### Malen Villarreal
+- **Lo que hice:** Instale Git, clone repositorio, y estuve practicando.
+- **Lo que haré:** Seguiré practicando.
